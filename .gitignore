@@ -13,3 +13,11 @@ __pycache__/
 /load_alerts.csv
 /eios.log
 /db_daily_load_curve.png
+# V5 运行时生成的结果
+/v5_summary_details_*.csv
+/v5_bus_results_*.csv
+/v5_line_results_*.csv
+/v5_daily_by_date_*.csv
+/v5_daily_powerflow_*.csv
+/v5_growth_day_*.csv
+/v5_growth_cases/
